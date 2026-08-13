@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Welcome Back</h1>
+        <p>Login to continue shopping.</p>
+
+        <form>
+
+            <label for="email">Email Address</label>
+            <input class="input"
+                type="email"
+                id="email"
+                placeholder="example@gmail.com"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input class="input"
+                type="password"
+                id="password"
+                minlength="8"
+                maxlength="20"
+                placeholder="Enter password"
+                required
+            >
+
+            <label>
+                <input type="checkbox">
+                Remember Me
+            </label>
+
+            <p>
+                <a href="#">Forgot Password?</a>
+            </p>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="register.html">Create Account</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
